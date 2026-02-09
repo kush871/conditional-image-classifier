@@ -1,0 +1,15 @@
+# Ignore the virtual environment folder
+task1/
+env/
+venv/
+__pycache__/
+*.pyc
+
+# Ignore Mac system files
+.DS_Store
+
+# Ignore the trained model (it's too big for standard GitHub)
+*.pth
+
+# Ignore large datasets
+images/
